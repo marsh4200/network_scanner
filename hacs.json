@@ -1,0 +1,5 @@
+{
+  "name": "Network Scanner",
+  "render_readme": true,
+  "homeassistant": "2025.10.0"
+}
